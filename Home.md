@@ -16,7 +16,7 @@ This couldn't be easier, simply specify the property path as you would in javasc
 
 To target the above property `MyProperty` and update it's value, you would set `MyProperty` as your Property Path.
   
-#### Nested objects
+### Nested objects
 
 ```json
 {
@@ -29,7 +29,7 @@ To target the above property `MyProperty` and update it's value, you would set `
 
 In the above example, you would target `MyProperty` the same as you would in javascript `MyNestedObject.MyProperty` You don't have to stop there, you can access properties on objects nested much deeper than that.
   
-#### Nested objects and arrays
+### Nested objects and arrays
 
 ```json
 {
@@ -58,7 +58,7 @@ There are a number of ways you can provide a value with which to update your pro
   
 This means you can also access an environment variable that has been set by another task, previously in your pipeline.  
 
-#### A differant use case example
+### A different use case example
 
 **I need a version number.**  
 I use [BugSnag]() for logging and alerting me of any errors in my app. One feature of BugSnag is, if I set a version number in my project's `appsettings.json` file (.net core app), I can associate errors with a specific app version. So, with that in mind, it would be handy if I could somehow get the current version number of my app and apply it to the BugSnag setting.  
@@ -73,4 +73,4 @@ So, AAV has provided me with a useful value in the means of a version number, st
 
 It may not seem like it, but that's pretty cool.  
 
-Don't panic if that use case made no sense, you can check out the [getting started](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/Getting-Started) for more information
+Don't panic if that use case made no sense, you can check out the [wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/Getting-Started) for more information
