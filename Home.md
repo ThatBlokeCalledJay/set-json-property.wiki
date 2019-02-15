@@ -73,4 +73,4 @@ So, AAV has provided me with a useful value in the means of a version number, st
 
 It may not seem like it, but that's pretty cool.  
 
-Don't panic if that use case made no sense, you can check out the [wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/Getting-Started) for more information
+Don't panic if that use case made no sense, you can check out [getting started](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/Getting-Started) for more information
