@@ -61,7 +61,7 @@ This means you can also access an environment variable that has been set by anot
 ### A different use case example
 
 **I need a version number.**  
-I use [BugSnag]() for logging and alerting me of any errors in my app. One feature of BugSnag is, if I set a version number in my project's `appsettings.json` file (.net core app), I can associate errors with a specific app version. So, with that in mind, it would be handy if I could somehow get the current version number of my app and apply it to the BugSnag setting.  
+I use [BugSnag](https://www.bugsnag.com/) for logging and alerting me of any errors in my app. One feature of BugSnag is, if I set a version number in my project's `appsettings.json` file (.net core app), I can associate errors with a specific app version. So, with that in mind, it would be handy if I could somehow get the current version number of my app and apply it to the BugSnag setting.  
 
 **Acquiring a version number.**  
 I also have an extension published in the market place which automatically updates you app's version number, [AutoAppVersion](https://marketplace.visualstudio.com/items?itemName=ThatBlokeCalledJay.thatblokecalledjay-autoappversion) or AAV for short. One of the settings for this extension enables you  to store a newly generated app version number in an environment variable of your choice.  Let's  say I specified `MyNewVersionNumber` as the environment variable. AAV would write the new value to this environment variable.
