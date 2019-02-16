@@ -58,7 +58,7 @@ There are a number of ways you can provide a value with which to update your pro
   
 This means you can also access an environment variable that has been set by another task, previously in your pipeline.  
 
-> You can check out the [getting started wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/Getting-Started) for more information.
+> **Check out** the [getting started wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/Getting-Started) for more information.
 
 ## My use case example
 
@@ -68,7 +68,7 @@ I use [BugSnag](https://www.bugsnag.com/) for logging and alerting me of any err
 **Acquiring a version number.**  
 I also have an extension published in the market place which automatically updates you app's version number, [AutoAppVersion](https://marketplace.visualstudio.com/items?itemName=ThatBlokeCalledJay.thatblokecalledjay-autoappversion) or AAV for short. One of the settings for this extension enables you  to store a newly generated app version number in an environment variable of your choice.  Let's  say I specified `MyNewVersionNumber` as the environment variable. AAV would write the new value to this environment variable.
 
-> Note: These environment variables don't need to be specified in your build definition's variables tab.
+> **Note:** These environment variables don't need to be specified in your build definition's variables tab.
 
 **Using the version number.**  
 So, AAV has provided me with a useful value in the means of a version number, stored in an environment variable `MyNewVersionNumber`. All I need to do now is set SetJsonProperty's Property Value field to `$(MyNewVersionNumber)` and the previously generated version number can be saved into my appsettings.json file, lovely-jubbly.  
@@ -81,4 +81,4 @@ Property Value: `$(MyNewVersionNumber)`
 
 And that's it.
 
-> Don't panic if that use case made no sense, you can check out the [my use case wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/My-Use-Case) for more information about how I achieved this.
+> **Don't panic** if that use case made no sense, you can check out the [my use case wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/My-Use-Case) for more information about how I achieved this.
