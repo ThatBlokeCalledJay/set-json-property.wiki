@@ -58,7 +58,7 @@ There are a number of ways you can provide a value with which to update your pro
   
 This means you can also access an environment variable that has been set by another task, previously in your pipeline.  
 
-You can check out the [getting started wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/Getting-Started) for more information.
+> You can check out the [getting started wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/Getting-Started) for more information.
 
 ## My use case example
 
@@ -81,4 +81,4 @@ Property Value: `$(MyNewVersionNumber)`
 
 And that's it.
 
-Don't panic if that use case made no sense, you can check out the [my use case wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/My-Use-Case) for more information about how I achieved this.
+> Don't panic if that use case made no sense, you can check out the [my use case wiki](https://github.com/ThatBlokeCalledJay/set-json-property/wiki/My-Use-Case) for more information about how I achieved this.
