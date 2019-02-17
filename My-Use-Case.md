@@ -32,7 +32,6 @@ This is great. At this point, my project file has a newly incremented version, `
 #### Applying my new version number.  
 The next thing I want to do, is update my settings for [BugSnag](https://www.bugsnag.com). I do this by updating my `appsettings.json` file. At the moment, my appsettings file is holding a static value for BugSnag.AppVersion. 
 
-{.json}
 ```
 }
   "BugSnag": {
@@ -60,7 +59,6 @@ We can then check our artifacts to make sure the `appsettings.json` file has act
 
 lo and behold, our setting has been updated.
 
-{.json}
 ```
 }
   "BugSnag": {
