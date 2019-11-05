@@ -2,7 +2,7 @@
 
 Update a specific json object's property with a specified value. You can target nested json objects, and even objects that belong to an array. 
   
-> Note: SetJsonProperty has been designed to work with Azure DevOps pipelines.
+> Note: SetJsonProperty has been designed to work with **Azure DevOps** pipelines running specifically on **Windows** machines.
   
 ## Set your property path
 
